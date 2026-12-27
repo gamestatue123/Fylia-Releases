@@ -1,0 +1,16 @@
+{
+ "apk": {
+  "file": "Fylia-0.17.0.apk",
+  "sha256": "a53f0e7686cd8734b9f05f4d8098077b6fe2059218e353cd8a2cff39159a827e",
+  "size": 578248
+ },
+ "code": 26,
+ "deb": {
+  "file": "fylia_0.17.0_all.deb",
+  "sha256": "094882e4026660ecf5efa9070f9e6ad00a7313fcf876852b96477a9dd4665c67",
+  "size": 829548
+ },
+ "notes": "Fylia Drive: browse your phone and computer files from any device.",
+ "published": 1798360419,
+ "version": "0.17.0"
+}
