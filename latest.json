@@ -1,16 +1,26 @@
 {
  "apk": {
-  "file": "Fylia-0.17.0.apk",
-  "sha256": "a53f0e7686cd8734b9f05f4d8098077b6fe2059218e353cd8a2cff39159a827e",
-  "size": 578248
+  "file": "Fylia-0.18.2.apk",
+  "sha256": "34ee5e67375acb58be61b855aa612ee9d14c968a0bf1f3f72537141765807b55",
+  "size": 586440
  },
- "code": 26,
+ "code": 29,
  "deb": {
-  "file": "fylia_0.17.0_all.deb",
-  "sha256": "094882e4026660ecf5efa9070f9e6ad00a7313fcf876852b96477a9dd4665c67",
-  "size": 829548
+  "file": "fylia_0.18.2_all.deb",
+  "sha256": "ae6b73518ad5be2cce8c5a90bb36e32085288775acd7c2e0b2f1ca36af2b67f8",
+  "size": 846934
  },
- "notes": "Fylia Drive: browse your phone and computer files from any device.",
- "published": 1798360419,
- "version": "0.17.0"
+ "notes": "Sound detection by running program.",
+ "published": 1798893931,
+ "rpm": {
+  "file": "fylia-0.18.2-1.noarch.rpm",
+  "sha256": "651063f63a2df842048139adf1d4524fdcde2a4e152237829a4e11da3d0562c8",
+  "size": 895826
+ },
+ "tar": {
+  "file": "fylia-0.18.2.tar.gz",
+  "sha256": "84e1c9f4ca11fb38a021341ee7b4ef8f383cca89389aaf15e604de187225c8a1",
+  "size": 907370
+ },
+ "version": "0.18.2"
 }
